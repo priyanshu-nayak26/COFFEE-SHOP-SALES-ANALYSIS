@@ -62,6 +62,9 @@ The dashboard includes four major KPIs:
 4. Best-Selling Coffee (based on transaction frequency)
 
 ## 📈 Dashboard Visualizations
+### Dashboard Preview
+
+![Coffee Shop Sales Analysis Dashboard](dashboard-preview.png)
 
 The Power BI dashboard includes:
 
