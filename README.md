@@ -64,7 +64,7 @@ The dashboard includes four major KPIs:
 ## 📈 Dashboard Visualizations
 ### Dashboard Preview
 
-![![Coffee Shop Sales Analysis Dashboard](COFFEE%20SHOP%20SALES%20ANALYSIS%20DASHBOARD.png)
+[Coffee Shop Sales Analysis Dashboard](COFFEE%20SHOP%20SALES%20ANALYSIS%20DASHBOARD.png)
 The Power BI dashboard includes:
 
 - Monthly Revenue Trend
