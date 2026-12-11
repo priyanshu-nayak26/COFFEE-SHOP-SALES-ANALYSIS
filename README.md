@@ -90,6 +90,8 @@ The Power BI dashboard includes:
 - `Coffee Sales.pbix` – Power BI project file containing the dashboard and analysis.
 - `Coffee Sales.pdf` – Exported PDF version of the dashboard.
 - `COFFEE SHOP SALES ANALYSIS DASHBOARD.png` – Dashboard preview image.
+
+  
 **Priyanshu Nayak**
 
 Data Analytics Intern | Computer Science Engineering Student
