@@ -86,11 +86,10 @@ The Power BI dashboard includes:
 
 ## 📁 Project Files
 
-- `Coffe_sales.csv` – Original dataset
-- `Coffee_Shop_Sales_Analysis.pbix` – Power BI project file
-- `Coffee_Shop_Sales_Analysis.pdf` – Exported dashboard report
-
-## 👨‍💻 Author
+- `Coffe_sales.csv` – Original coffee shop sales dataset.
+- `Coffee Sales.pbix` – Power BI project file containing the dashboard and data analysis.
+- `Coffee Sales.pdf` – Exported PDF version of the final dashboard.
+- `COFFEE SHOP SALES ANALYSIS DASHBOARD.png` – Dashboard preview image.
 
 **Priyanshu Nayak**
 
