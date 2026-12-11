@@ -64,7 +64,7 @@ The dashboard includes four major KPIs:
 ## 📈 Dashboard Visualizations
 ### Dashboard Preview
 
-[Coffee Shop Sales Analysis Dashboard](COFFEE%20SHOP%20SALES%20ANALYSIS%20DASHBOARD.png)
+![Coffee Shop Sales Analysis Dashboard](COFFEE%20SHOP%20SALES%20ANALYSIS%20DASHBOARD.png)
 The Power BI dashboard includes:
 
 - Monthly Revenue Trend
@@ -87,10 +87,9 @@ The Power BI dashboard includes:
 ## 📁 Project Files
 
 - `Coffe_sales.csv` – Original coffee shop sales dataset.
-- `Coffee Sales.pbix` – Power BI project file containing the dashboard and data analysis.
-- `Coffee Sales.pdf` – Exported PDF version of the final dashboard.
+- `Coffee Sales.pbix` – Power BI project file containing the dashboard and analysis.
+- `Coffee Sales.pdf` – Exported PDF version of the dashboard.
 - `COFFEE SHOP SALES ANALYSIS DASHBOARD.png` – Dashboard preview image.
-
 **Priyanshu Nayak**
 
 Data Analytics Intern | Computer Science Engineering Student
